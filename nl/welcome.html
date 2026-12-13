@@ -162,7 +162,7 @@ Dr. Jochen Pedro G. Eeckhoudt</p>
 			];
     // Check if this code is a video code
 			if (videoCodes.includes(code.toUpperCase())) {
-				const fileName = `${code}.mp4`;
+				const fileName = `${code.toUpperCase()}.mp4`;
         // Stop any currently playing audio
 				audio.pause();
 				audio.currentTime = 0;
@@ -182,7 +182,7 @@ Dr. Jochen Pedro G. Eeckhoudt</p>
 				return;
 			}
     // Otherwise, play the normal audio message
-			const fileName = `${code}.m4a`;
+			const fileName = `${code.toUpperCase()}.m4a`;
 			video.pause();
 			video.currentTime = 0;
 			$('#videoModal').modal('hide');
